@@ -7,8 +7,9 @@ Also, sometimes it is possible to have conflicts in identifying the needed perso
 
 As a solution this web-based application can be introduced that anyone can access anytime easily. Here it facilitates user to search for the place they expect to visit or the person they want to meet. Then users will be directed to that particular place with relevant floor number in the 3D model. Also, it is directly linked to the official pages of the department lecturers. So, users can easily access the necessary details like contact information etc.
 And another specification about this 3D map is user can experience on the way along to that place in a realistic manner and by clicking on a particular place, they can see the relevant information about the place.
-### sdf
-
+#
+#
+sd
 
 
 
